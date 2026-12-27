@@ -1,7 +1,6 @@
 # BillShield — Know every recurring payment before it surprises you
 
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/f23def68-e960-46c9-9525-fbd69171a254" />
-
+[![CI](https://github.com/Jas-sre/BillShield/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Jas-sre/BillShield/actions/workflows/ci.yml) · [**Live demo**](https://jas-sre.github.io/BillShield/)
 
 **Recurring-payment intelligence and cash-flow planning for Indian users.** BillShield brings bills, subscriptions,
 EMIs, insurance premiums, investments and UPI AutoPay-style mandates into one calm timeline, shows how they affect the
@@ -13,6 +12,14 @@ balance in the coming days, and helps protect essential payments.
 
 Built as a **DRUNIX Hackathon fintech prototype**. Everything is simulated, local and read-only in the real world — no
 backend, no accounts, no API keys, no real money.
+
+### Dashboard preview
+
+![BillShield dashboard showing the simulated balance, payment forecast and plan recommendation](https://github.com/user-attachments/assets/f23def68-e960-46c9-9525-fbd69171a254)
+
+*Screenshot from the live demo using simulated seed data; no real bank information is shown.*
+
+[Open the interactive demo](https://jas-sre.github.io/BillShield/)
 
 **Contents** — [Highlights](#1-highlights) · [Tech stack](#2-tech-stack) · [Setup](#3-setup) · [Features](#4-features)
 · [Project structure](#5-project-structure) · [Demo persona and data](#6-demo-persona-and-data) · [Forecast

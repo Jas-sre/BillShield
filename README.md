@@ -1,5 +1,8 @@
 # BillShield — Know every recurring payment before it surprises you
 
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/f23def68-e960-46c9-9525-fbd69171a254" />
+
+
 **Recurring-payment intelligence and cash-flow planning for Indian users.** BillShield brings bills, subscriptions,
 EMIs, insurance premiums, investments and UPI AutoPay-style mandates into one calm timeline, shows how they affect the
 balance in the coming days, and helps protect essential payments.
